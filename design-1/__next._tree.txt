@@ -1,4 +1,4 @@
-:HL["/forn-haretna-site/_next/static/chunks/1wr_2eu6f-cvx.css","style"]
+:HL["/forn-haretna-site/_next/static/chunks/035of45hi1g8b.css","style"]
 :HL["/forn-haretna-site/_next/static/media/1dd910b1dd15841f-s.p.2cslzs_83-cos.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/forn-haretna-site/_next/static/media/25749dd09fc345e8-s.p.0ji0xjltb6ro5.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/forn-haretna-site/_next/static/media/287c4719623b0d7c-s.p.10yd3ypge-a6n.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -13,4 +13,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"design-1","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(ar)","h":112,"c":"$Q2"}]]
-0:{"b":"4T4dzArXNKLhs5jbVuvtq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"VXzjkpZpF7YbY0OR5qDet","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
